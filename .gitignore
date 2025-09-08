@@ -1,0 +1,28 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+.vscode/
+.vs/
+*.VC.db
+*.opensdf
+*.sdf
+*.pdb
+*.ipdb
+*.iobj
+
+# Ignore user-specific config
+*.user
+*.userprefs
+
+# Ignore backups
+*.bak
+*.tmp
+
+# Ignore local build data
+Build/
