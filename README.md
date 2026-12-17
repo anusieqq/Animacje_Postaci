@@ -19,7 +19,8 @@ Umiejętność prowadzenia kompletnego pipeline'u animacji: od riggingu i animow
 
 ### Jak pobrać i otworzyć
 
-Projekt waży około 1,5 GB, więc pobieranie może potrwać. ```bash
+Projekt waży około 1,5 GB, więc pobieranie może potrwać. 
+```bash
 git clone https://github.com/anusieqq/Animacje_Postaci.git
 cd Animacje_Postaci
 ```
